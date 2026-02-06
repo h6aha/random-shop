@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hamza's Random Shop</title>
+    <!--
+      This site is a simple static e‑commerce demo built for the user.
+      It features a grid of products, each with a description and a placeholder
+      PayPal button.  To take this site live you will need to replace the
+      placeholder PayPal button IDs with your own and host the files on a
+      platform such as GitHub Pages.  See the README file for guidance.
+    -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1 class="site-title">Hamza's Random Shop</h1>
+        <nav>
+          <ul>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    
+    <section class="hero">
+      <div class="container">
+        <h2>Discover unique items from around the world</h2>
+        <p>
+          Browse our curated collection of mugs, notebooks and apparel.  Each
+          purchase supports independent artisans.
+        </p>
+      </div>
+    </section>
+
+    <section id="products" class="products-section">
+      <div class="container">
+        <h2>Featured Products</h2>
+        <div class="product-grid">
+          <!-- Product 1 -->
+          <div class="product-card">
+            <img src="https://picsum.photos/seed/mug/300/200" alt="Vintage Mug" />
+            <h3>Vintage Mug</h3>
+            <p class="price">€12.00</p>
+            <p class="description">
+              A charming ceramic mug with a hand‑painted pattern.  Perfect
+              for morning coffee or tea.
+            </p>
+            <!-- PayPal buy button (placeholder) -->
+            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+              <input type="hidden" name="cmd" value="_s-xclick" />
+              <!-- Replace the hosted_button_id with your own ID from PayPal -->
+              <input type="hidden" name="hosted_button_id" value="REPLACE_WITH_YOUR_BUTTON_ID_MUG" />
+              <input type="submit" value="Buy Now" class="buy-button" />
+            </form>
+          </div>
+          <!-- Product 2 -->
+          <div class="product-card">
+            <img src="https://picsum.photos/seed/notebook/300/200" alt="Creative Notebook" />
+            <h3>Creative Notebook</h3>
+            <p class="price">€8.00</p>
+            <p class="description">
+              A sleek notebook with dotted pages for sketches, notes and
+              inspiration on the go.
+            </p>
+            <!-- PayPal buy button (placeholder) -->
+            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+              <input type="hidden" name="cmd" value="_s-xclick" />
+              <input type="hidden" name="hosted_button_id" value="REPLACE_WITH_YOUR_BUTTON_ID_NOTEBOOK" />
+              <input type="submit" value="Buy Now" class="buy-button" />
+            </form>
+          </div>
+          <!-- Product 3 -->
+          <div class="product-card">
+            <img src="https://picsum.photos/seed/shirt/300/200" alt="Stylish T‑shirt" />
+            <h3>Stylish T‑shirt</h3>
+            <p class="price">€15.00</p>
+            <p class="description">
+              Soft cotton tee available in multiple sizes.  Show your style
+              wherever you go.
+            </p>
+            <!-- PayPal buy button (placeholder) -->
+            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+              <input type="hidden" name="cmd" value="_s-xclick" />
+              <input type="hidden" name="hosted_button_id" value="REPLACE_WITH_YOUR_BUTTON_ID_SHIRT" />
+              <input type="submit" value="Buy Now" class="buy-button" />
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container">
+        <h2>About Us</h2>
+        <p>
+          Hamza's Random Shop is a small online store selling hand‑picked
+          curiosities and everyday items.  We partner with independent artisans
+          and suppliers to bring unique goods directly to your doorstep.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2026 Hamza's Random Shop. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
